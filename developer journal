@@ -1,0 +1,34 @@
+1. Entry 1 12/5
+  While working on the starter code, I encountered numerous problems. VS code showed an 
+  "expected intended block" error on line 39 and a "uninident amount does not match previous
+  indent" error on line 57. I learned that python depends on correct indentation and that 
+  methods need to be placed inside corrected classes. I fixed the indention and corrected
+  where the code was placed.
+2. Entry 2 12/5
+  When testing the transaction file, I needed to make sure the program could find 
+  and read transactions.txt. I checked to make sure that the file was inside the 
+  same project folder as the Python program. I remembered that Python needs the correct
+  file path to access outside files. I was able to load the transactions and use the 
+  program to display them.
+3. entry 3 12/7
+  I ran into more indentation problems while editing the program. VS code showed five errors.
+  I realized working through duplicate file tabs could cause confusion about which version 
+  I was changing. I went back to the correct project file and checked the placement and 
+  indentation of the methods.
+4. entry 12/9
+  I noticed multiple copies of my final starter code opened in vs code. One tab was connected 
+  to my downloads folder instead of my FinTrack project folder. This caused me to edit the 
+  wrong copy of porgram. I checked the file location and switched the copy inside my FinTrack 
+  folder. 
+5. entry 12/14
+  I had trouble running the python in github even though it worked in VS code. I had to 
+  make sure both files my project and tranasaction.txt were both in codespace. After I 
+  lunched the terninal and tried the code again by launching the first 2 option menus. 
+  Once it worked I realzed that the transaction txt file needs to be with the code not 
+  only in VS code but also in github.
+6. 12/14
+  I was making sure my latest project files were saved and uploaded to GIThub. When doing the 
+  sync process to push my changes into the repository. I learned that saving 
+  a file in the editor does not automatically mean the changes are uploaded to Github. I
+  completed the sync and added the READ.ME file explainign the prokect and how to run it.
+  
